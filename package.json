@@ -1,0 +1,33 @@
+{
+  "name": "filo-data-storage-component",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "copy:js": "copyfiles --up 1 src/assets/js/**/*.js ./dist/",
+    "copy:fonts": "copyfiles --up 1 src/assets/fonts/**/*.woff2 ./dist/",
+    "copy:images": "copyfiles --up 1 src/assets/images/**/*.{png,jpg,jpge,svg,webp} ./dist/",
+    "copy:sass": "sass --no-source-map src/assets/sass:dist/assets/css",
+    "copy:html": "copyfiles --up 1 src/**/*.html ./dist/",
+    "watch:js": "onchange src/assets/js/**/*.js -- pnpm run copy:js",
+    "watch:fonts": "onchange src/assets/fonts/**/*.woff2 -- pnpm run copy:fonts",
+    "watch:images": "onchange src/assets/images/**/*.{png,jpg,jpge,svg,webp} -- pnpm run copy:images",
+    "watch:sass": "sass --watch --no-source-map src/assets/sass:dist/assets/css",
+    "watch:html": "onchange src/**/*.html -- pnpm run copy:html",
+    "server": "browser-sync start  -s './dist' -f './dist' --no-open --reload-delay 50 --no-ui --no-inject-changes",
+    "start": "npm-run-all --parallel server watch:* ",
+    "build": "npm-run-all --parallel copy:*"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "copyfiles": "^2.4.1",
+    "npm-run-all": "^4.1.5",
+    "onchange": "^7.1.0",
+    "prettier": "^3.7.4",
+    "sass-embedded": "^1.97.0"
+  },
+  "packageManager": "pnpm@10.26.0+sha512.3b3f6c725ebe712506c0ab1ad4133cf86b1f4b687effce62a9b38b4d72e3954242e643190fc51fa1642949c735f403debd44f5cb0edd657abe63a8b6a7e1e402"
+}

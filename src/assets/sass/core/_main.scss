@@ -1,0 +1,58 @@
+@use "../abstract" as *;
+
+main {
+  width: min(1120px, 100%);
+  display: grid;
+  row-gap: 2rem;
+}
+
+.featured-article {
+  border-radius: $br-extra-small;
+  &:nth-child(1) {
+    background-color: $clr-purple-500;
+    padding: 1.25rem 2.75rem;
+    text-align: center;
+
+    & > h2 {
+      color: $clr-white;
+      font-size: $fs-800;
+      font-weight: 500;
+      line-height: 0.95;
+      margin-block: 1.25rem 1.4rem;
+      & > .enhance {
+        color: $clr-yellow-500;
+      }
+    }
+
+    & > img {
+      margin-inline: auto;
+      height: 1.75rem;
+      display: block;
+    }
+
+    & > p {
+      margin-block-start: 0.35rem;
+      font-size: $fs-500;
+      color: $clr-purple-100;
+    }
+  }
+
+  &:nth-child(2) {
+    background-color: $clr-white;
+    padding: 0.8rem 1.1rem;
+
+    & > h2 {
+      color: $clr-black;
+      line-height: 0.9;
+      font-size: $fs-600;
+      font-weight: 600;
+      margin-block: 0.8rem 0rem;
+    }
+
+    & > img {
+      margin-inline: auto;
+      height: 4.4rem;
+      display: block;
+    }
+  }
+}
