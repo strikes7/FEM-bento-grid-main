@@ -8,6 +8,8 @@ main {
 
 .featured-article {
   border-radius: $br-extra-small;
+  box-sizing: border-box;
+
   &:nth-child(1) {
     background-color: $clr-purple-500;
     padding: 1.25rem 2.75rem;
@@ -37,7 +39,8 @@ main {
     }
   }
 
-  &:nth-child(2) {
+  &:nth-child(2),
+  &:nth-child(3) {
     background-color: $clr-white;
     padding: 0.9rem 1.1rem;
 
@@ -52,6 +55,26 @@ main {
     & > img {
       margin-inline: auto;
       height: 4.1rem;
+      display: block;
+    }
+  }
+  &:nth-child(3) {
+    background-color: $clr-yellow-500;
+    padding-block-end: 0;
+    height: 13.5rem;
+    overflow: hidden;
+    position: relative;
+
+    & > h2 {
+      margin-block: 0.125rem 1rem;
+    }
+
+    & > img {
+      position: absolute;
+      bottom: -1.25rem;
+      margin-inline: 0;
+      height: auto;
+      width: 13.5rem;
       display: block;
     }
   }
