@@ -133,6 +133,22 @@ main {
 }
 .featured-article:nth-child(7) > img {
   height: 5.25rem;
+  margin-block-end: -0.25rem;
+}
+.featured-article:nth-child(8) {
+  padding: 1.5rem;
+  background-color: hsl(39, 100%, 71%);
+}
+.featured-article:nth-child(8) > h2 {
+  color: hsl(0, 0%, 7%);
+  line-height: 0.9em;
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-block: 0rem 1.3rem;
+}
+.featured-article:nth-child(8) > img {
+  height: 13.875rem;
+  margin-block-end: -0.25rem;
 }
 
 .small-title {
