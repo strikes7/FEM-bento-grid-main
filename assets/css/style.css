@@ -37,18 +37,18 @@ main {
   font-size: 1.1rem;
   color: hsl(254, 88%, 90%);
 }
-.featured-article:nth-child(2), .featured-article:nth-child(3) {
+.featured-article:nth-child(2), .featured-article:nth-child(3), .featured-article:nth-child(4) {
   background-color: hsl(0, 0%, 100%);
   padding: 0.9rem 1.1rem;
 }
-.featured-article:nth-child(2) > h2, .featured-article:nth-child(3) > h2 {
+.featured-article:nth-child(2) > h2, .featured-article:nth-child(3) > h2, .featured-article:nth-child(4) > h2 {
   color: hsl(0, 0%, 7%);
   line-height: 0.9;
   font-size: 1.5rem;
   font-weight: 600;
   margin-block: 0.8rem 0rem;
 }
-.featured-article:nth-child(2) > img, .featured-article:nth-child(3) > img {
+.featured-article:nth-child(2) > img, .featured-article:nth-child(3) > img, .featured-article:nth-child(4) > img {
   margin-inline: auto;
   height: 4.1rem;
   display: block;
@@ -70,6 +70,22 @@ main {
   height: auto;
   width: 13.5rem;
   display: block;
+}
+.featured-article:nth-child(4) {
+  text-align: center;
+  background-color: hsl(254, 88%, 90%);
+}
+.featured-article:nth-child(4) > h2 {
+  margin-block: 1.1rem 1.5rem;
+}
+.featured-article:nth-child(4) > img {
+  height: 17rem;
+}
+.featured-article:nth-child(4) > p {
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.1;
+  margin-inline: 0.9rem;
 }
 
 body {
