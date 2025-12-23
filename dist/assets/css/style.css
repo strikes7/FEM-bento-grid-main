@@ -108,12 +108,31 @@ main {
   padding: 1.5rem;
 }
 .featured-article:nth-child(6) > h2 {
+  color: hsl(0, 0%, 7%);
   font-size: 2.75rem;
   font-weight: 500;
   margin-block: -0.8rem 1.1rem;
 }
 .featured-article:nth-child(6) > img {
   height: 4.25rem;
+}
+.featured-article:nth-child(7) {
+  padding: 1.875rem;
+  background-color: hsl(31, 66%, 93%);
+}
+.featured-article:nth-child(7) > h2 {
+  color: hsl(0, 0%, 7%);
+  line-height: 0.9em;
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-block: 0rem 1.3rem;
+}
+.featured-article:nth-child(7) > h2 > .enhance {
+  font-style: italic;
+  color: hsl(256, 67%, 59%);
+}
+.featured-article:nth-child(7) > img {
+  height: 5.25rem;
 }
 
 .small-title {
