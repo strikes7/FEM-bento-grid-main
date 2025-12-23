@@ -117,4 +117,23 @@ main {
       height: 12.5rem;
     }
   }
+  &:nth-child(6) {
+    background-color: $clr-white;
+    padding: 1.5rem;
+
+    & > h2 {
+      font-size: $fs-800;
+      font-weight: 500;
+      margin-block: -0.8rem 1.1rem;
+    }
+
+    & > img {
+      height: 4.25rem;
+    }
+  }
+}
+
+.small-title {
+  display: block;
+  font-size: $fs-500;
 }
