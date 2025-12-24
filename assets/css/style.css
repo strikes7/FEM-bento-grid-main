@@ -3,7 +3,7 @@
   src: url("../fonts/DMSans-VariableFont_opsz,wght.woff2");
 }
 main {
-  width: min(1120px, 100%);
+  max-width: 23.75rem;
   display: grid;
   gap: 2rem;
 }
